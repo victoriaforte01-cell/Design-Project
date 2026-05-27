@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Equestrian Form</title>
+        <link rel="stylesheet" href="form.css">
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo-btn">
+                <img src="horse-cute-logo-png.webp" alt="Home" width="200" height="200">
+            </a>
+    
+            <div class="topnav">
+                <a class="active" href="#home">Home</a>
+                <a href="form.html">FORM</a>
+                <a href="table.html">TABLE</a>
+                <a href="breeds.html">BREEDS</a>
+                <a href="facts.html">FUN FACTS</a>
+                <input type="text" placeholder="Search..">
+              </div>
+        </header>
+        <h1>Equestrian Form</h1>
+        <form>
+        <label for="username">Enter your username:</label>
+        <input type="text" id="username" name="username" required>
+        <br><br>
+        <label for="email">Enter your email:</label >
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="password">Enter your password:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <p>Discipline Choice</p>
+        <input type="radio" name="Discipline." value="Hunter Jumper" id="option1">
+        <label for="option1">Hunter Jumper</label><br>
+        <input type="radio" name="Discipline.." value="Showjumper" id="option2">
+        <label for="option2">Showjumper</label><br>
+        <input type="radio" name=".Discipline" value="Barrel Race" id="option3">
+        <label for="option3">Barrel Race</label>
+        <br>
+        <input type="radio" name="..Discipline" value="Pole Bending" id="option1">
+        <label for="option4">Pole Bending</label><br>
+        <input type="radio" name="...Discipline" value="Dressage" id="option3">
+        <label for="option5">Dressage</label>
+        <br>
+        <input type="radio" name="-Discipline" value="Horse Bronco" id="option1">
+        <label for="option4">Horse Bronco</label><br>
+        <input type="radio" name="--Discipline" value="Other" id="option3">
+        <label for="option5">Other</label>
+        <br>
+        <p>Questions for Equestrian</p>
+        <label for="question">Security Question</label>
+        <select name="question" id="question">
+            <option value="q1">What materials are needed?</option>
+            <option value="q2">How do I ensure a safe ride?</option>
+            <option value="q3">How do I pick the best horse for my standards?</option>
+        </select>
+        <br><br>
+        <label for="answer">Security answer</label>
+        <input type="text" name="answer" id="answer">
+        <br><br>
+        <label for="bio">What You Look For in a Horse:</label><br>
+        <textarea name="bio" id="bio" cols="30" rows="10" placeholder="Enter your bio..."></textarea>
+        <br><br>
+        <label for="my file">Upload a picture of a Suitable Horse:</label>
+        <input type="file" name="my file" id="my file">
+        <br><br>
+        <p>Preffered Breed:</p>
+        <input type="radio" name="Breed" value="Quarter Horse" id="option1">
+        <label for="option1">Quarter Horse</label><br>
+        <input type="radio" name="Breed.." value="Arabian" id="option3">
+        <label for="option3">Arabian</label><br>
+        <input type="radio" name="Breed.-" value="Morgan" id="option2">
+        <label for="option2">Morgan</label><br>
+        <input type="radio" name="Breed..." value="Warmblood" id="option3">
+        <label for="option3">Warmblood</label><br>
+        <input type="radio" name="Breed--" value="Thoroughbred" id="option1">
+        <label for="option1">Thoroughbred</label><br>
+        <input type="radio" name="Breed_" value="Andalusion" id="option2">
+        <label for="option2">Andalusion</label><br>
+        <input type="radio" name=".Breed" value="Other" id="option2">
+        <label for="option2">Other</label><br>
+        <br><br>
+        <input type="submit" name="submit" id="submit">
+        <input type="reset" name="reset" id="reset" >
+        </form>
+    </body>
+</html>
